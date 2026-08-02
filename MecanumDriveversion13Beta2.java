@@ -11,7 +11,7 @@
 // @TeleOp(name = "Mecanum Drive version13 Beta (Dist Hold, Then Rotate)", group = "TeleOp")
 // public class MecanumDriveversion13Beta2 extends LinearOpMode {
 // 
-//     // --- DRIVE MOTOR DECLARATIONS ---
+//     // DRIVE MOTOR DECLARATIONS ---
 //     private DcMotor frontLeft, frontRight, backLeft, backRight;
 //     private double drive, strafe, rotate;
 //     private double speedMultiplier = 1.0;
