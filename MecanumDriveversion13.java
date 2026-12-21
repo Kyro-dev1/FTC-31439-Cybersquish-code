@@ -8,19 +8,19 @@ import com.qualcomm.robotcore.hardware.DcMotorSimple;
 @TeleOp(name = "Mecanum Drive version 13", group = "TeleOp")
 public class MecanumDriveversion13 extends LinearOpMode {
 
-    // --- DRIVE MOTOR DECLARATIONS ---
+    //DRIVE MOTOR DECLARATIONS
     private DcMotor frontLeft, frontRight, backLeft, backRight;
     private double drive, strafe, rotate;
     private double speedMultiplier = 1.0;
     private boolean isRotationInverted = false; 
     private boolean yPressed = false;
 
-    // --- SUBSYSTEM MOTOR DECLARATIONS ---
+    //SUBSYSTEM MOTOR DECLARATIONS
     private DcMotor bumperIntake;
     private DcMotor processor;
     private DcMotor launcherMotor1, launcherMotor2;
 
-    // --- SUBSYSTEM CONTROL VARIABLES ---
+    //SUBSYSTEM CONTROL VARIABLES
     private double intakePower = 0.0;
     private boolean aPressed = false;
     private final double INTAKE_SPEED = 1.0;
