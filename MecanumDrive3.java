@@ -94,7 +94,7 @@ public class MecanumDrivev3 extends LinearOpMode {
         // Constrain angle between 0-180° (adjust as needed)
         targetArmAngle = Math.max(0, Math.min(180, targetArmAngle));
     }
-
+//this bum section, dont even get me started...
     private void updateArmPosition() {
         double currentAngle = lowerArm.getCurrentPosition() / COUNTS_PER_DEGREE;
         double error = targetArmAngle - currentAngle;
