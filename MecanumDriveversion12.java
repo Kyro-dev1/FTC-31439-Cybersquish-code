@@ -103,9 +103,9 @@ public class MecanumDriveversion12 extends LinearOpMode {
             Math.max(Math.abs(backLeftPower), Math.abs(backRightPower))
         );
 
-        // NOTE: The check for maxPower > 0.7 and then normalizing is unconventional.
+        // please note the following: The check for maxPower > 0.7 and then normalizing is unconventional.
         // Typically, you normalize if maxPower > 1.0 to preserve full speed range.
-        // I will adjust to normalize only if a motor is commanded above 1.0.
+        // you will adjust to normalize only if a motor is commanded above 1.0.
         if (maxPower > 1.0) { 
             frontLeftPower /= maxPower;
             frontRightPower /= maxPower;
