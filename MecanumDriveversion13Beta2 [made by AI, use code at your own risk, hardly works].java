@@ -11,13 +11,13 @@
 // @TeleOp(name = "Mecanum Drive version13 Beta (Dist Hold, Then Rotate)", group = "TeleOp")
 // public class MecanumDriveversion13Beta2 extends LinearOpMode {
 // 
-//     // DRIVE MOTOR DECLARATIONS ---
+//     // DRIVE MOTOR DECLARATIONS
 //     private DcMotor frontLeft, frontRight, backLeft, backRight;
 //     private double drive, strafe, rotate;
 //     private double speedMultiplier = 1.0;
 //     private boolean yIsActive = false; 
 //     private boolean distanceMet = false; 
-//     // --- SENSOR & P-CONTROL DECLARATIONS ---
+//     //SENSOR & P-CONTROL DECLARATIONS
 //     private DistanceSensor distanceSensor;
 //     
 //     private final double TARGET_DISTANCE_CM = 100.0; 
@@ -25,16 +25,16 @@
 //     private final double MAX_AUTO_SPEED = 0.3;   
 //     private final double DIST_TOLERANCE_CM = 2.0;
 //     
-//     // --- ROTATION CONSTANT ---
+//     //ROTATION CONSTANT
 //     private final double ROTATION_POWER = -0.3; 
 //     private double currentDistance = 0.0; 
 // 
-//     // --- SUBSYSTEM MOTOR DECLARATIONS ---
+//     //SUBSYSTEM MOTOR DECLARATIONS
 //     // private DcMotor bumperIntake;
 //     // private DcMotor processor;
 //     private DcMotor launcherMotor1, launcherMotor2;
 // 
-//     // --- SUBSYSTEM CONTROL VARIABLES ---
+//     //SUBSYSTEM CONTROL VARIABLES
 //     private double intakePower = 0.0;
 //     private boolean aPressed = false; 
 //     private final double INTAKE_SPEED = 0.6;
@@ -52,7 +52,7 @@
 // 
 //         while (opModeIsActive()) {
 // 
-//             // --- DRIVE MODE SWITCHING ---
+//             //DRIVE MODE SWITCHING
 //             if (gamepad1.y) {
 //                 if (!yIsActive) {
 //                     // Reset state when Y is first pressed
@@ -206,7 +206,7 @@
 //         backRight.setDirection(DcMotorSimple.Direction.FORWARD);
 //         setDriveMotorModes(DcMotor.RunMode.RUN_WITHOUT_ENCODER); 
 //         
-//         // --- Distance Sensor ---
+//         //Distance Sensor
 //         try {
 //             
 //             distanceSensor = hardwareMap.get(DistanceSensor.class, "distanceSensor");
@@ -215,7 +215,7 @@
 //             distanceSensor = null;
 //         }
 // 
-//         // --- Subsystem Motors ---
+//         //ubsystem Motors
 //         bumperIntake = hardwareMap.get(DcMotor.class, "bumperIntake");
 //         // processor = hardwareMap.get(DcMotor.class, "processor");
 //         launcherMotor1 = hardwareMap.get(DcMotor.class, "launcher1");
